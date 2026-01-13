@@ -1,0 +1,14 @@
+# Environment Variables
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+*.txt
